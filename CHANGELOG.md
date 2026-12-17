@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.2.0
+
+- Target the current 76-tool public owner-approval contract (65 readers, 11 proposal mutations).
+- Add Conversation rules and Knowledge and instruction changes, for 12 intent-based skills.
+- Cover sales activity, operational backlog, document detail and conflicts, document lifecycle, gap resolution, catalog disclosure/offers and batch proposals.
+- Keep the existing endpoint, branding, OAuth and first-party owner approval; no direct writes or authentication secrets through Claude.
+- Tool availability remains conditional on permissions, server configuration and directory review.
+
 ## 2.0.2
 
 - Add the existing 33CRM brand icon and explicit privacy, support and terms URLs.
